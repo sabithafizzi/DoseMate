@@ -1,4 +1,5 @@
-const CACHE = 'dosemate-v1';
+importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
+const CACHE = 'dosemate-v2';
 const FILES = ['./','./index.html','./style.css','./app.js','./manifest.json','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-180.png','./images/signature.png'];
 
 self.addEventListener('install', e => {
