@@ -3,6 +3,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>DoseMate</title>
+  <meta name="theme-color" content="#063f3a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Special+Elite&family=Tiro+Bangla&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -378,4 +382,6 @@ async function checkUpdate(){
     }
   }catch(e){ txt.textContent='ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। পরে আবার চেষ্টা করুন।'; }
 }
+</script><script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script></html>
