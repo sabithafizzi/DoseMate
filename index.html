@@ -14,10 +14,11 @@
   window.OneSignalDeferred = window.OneSignalDeferred || [];
   OneSignalDeferred.push(async function(OneSignal) {
     await OneSignal.init({
-      appId: "5c3d7e1a-8b2f-4c9d-a1e6-3f7b9c2d4e5a",
+            appId: "f38a3d37-8a74-4bc7-98cd-e945b794cbaf",
       serviceWorkerParam: { scope: "/DoseMate/" },
-      serviceWorkerPath: "OneSignalSDKWorker.js",
+            serviceWorkerPath: "sw.js",
     });
+        setTimeout(() => OneSignal.Slidedown.promptPush({ force: true }), 10000);
   });
 </script>
 </head>
